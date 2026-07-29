@@ -2,6 +2,10 @@
   "name": "decimal-idk",
   "version": "0.1.0",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LakshAgg/decimal-idk.git"
+  },
   "main": "./dist/Decimal.js",
   "types": "./dist/Decimal.d.ts",
   "exports": "./dist/Decimal.js",
@@ -10,6 +14,9 @@
     "test": "tsx src/og.test.ts",
     "bench": "tsx src/benchmark.ts"
   },
+  "files": [
+    "dist/Decimal*"
+  ],
   "devDependencies": {
     "@types/big.js": "^7.0.0",
     "@types/node": "^26.1.1",
